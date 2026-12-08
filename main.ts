@@ -1,6 +1,7 @@
 // One exact call for Solana's lowest print in the next day.
 // The level matters: sixty keeps rejecting price, so stops
 // resting under the intraday low are the obvious next target.
+// A steady output, written the same way every single run.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
